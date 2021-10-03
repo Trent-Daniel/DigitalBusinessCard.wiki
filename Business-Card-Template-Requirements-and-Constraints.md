@@ -11,7 +11,4 @@
   * first name: xxx
   * last name: xxx
   * enter more fields
-* Must have at least the following fields filled:
-  * first name
-  * last name
-  * email
+* All required fields must be filled; required fields are listed here: https://github.com/Trent-Daniel/DigitalBusinessCard/wiki/Business-Card-Supported-Fields#required-fields
