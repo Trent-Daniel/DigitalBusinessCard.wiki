@@ -1,4 +1,4 @@
-#All business cards should follow the following rules:
+# All business cards should follow the following rules:
 * Must not contain offensive language. The criteria for what is offensive language is determined by the administrator. Currently, the criteria include:
   * slurs
   * graphics or language containing explicit or implicit violence
